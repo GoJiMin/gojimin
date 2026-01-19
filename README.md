@@ -18,7 +18,6 @@ Prolip은 Protein과 Deadlift를 조합한 닉네임입니다.
   ### Contacts
   [![BLOG](https://img.shields.io/badge/Tech%20Blog-FFFFFF?style=for-the-badge&logo=Barmenia&logoColor=black)](https://www.gojimin.com)
   [![GMAIL](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gojimin3095@gmail.com)
-  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/im_jnin/)
 
   </br>
   
