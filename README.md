@@ -21,5 +21,5 @@ Prolip은 Protein과 Deadlift를 조합한 닉네임입니다.
 
   </br>
   
-  [![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=prolip)](https://solved.ac/prolip/) 
+  [![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=gojimin3095)](https://solved.ac/gojimin3095) 
 </div>
